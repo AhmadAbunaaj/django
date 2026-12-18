@@ -1,1 +1,36 @@
-{"skill": "ac03dee0.decdf1e9", "harness": "1.1", "name": "التقويم والصلاة", "prompt": "ويدجت للآيفون مثل الصورة: اليوم، التاريخ الميلادي والهجري بأرقام عربية، عدّاد تنازلي للصلاة القادمة، شريط تقدّم وكم يوم باقي على رمضان، بتصميم كريمي فاخر ولون بني محمر", "look": {"level": 1, "style": "Mihrab arch", "idea": "Today's Hijri and Gregorian date, next prayer, Ramadan countdown", "hero": "Hijri day numeral on a mihrab arch beside the Gregorian day", "archetype": "number", "palette": "warm cream ground, deep maroon accent, pale sand arch; espresso ground with rose-copper accent in dark mode", "type": "default, numerals bold, Arabic-Indic digits"}, "hosts": [], "location": true, "settings": [], "connector": null, "updates": [{"kind": "clock", "origin": "inferred", "every": "second"}, {"kind": "clock", "origin": "inferred", "every": 90}, {"kind": "poll", "origin": "inferred", "minutes": 360}]}
+{
+ "skill": "ac03dee0.54d78aa5",
+ "harness": "1.1",
+ "name": "التقويم والصلاة",
+ "prompt": "ويدجت للآيفون مثل الصورة: اليوم، التاريخ الميلادي والهجري بأرقام عربية، عدّاد تنازلي للصلاة القادمة، شريط تقدّم وكم يوم باقي على رمضان، بتصميم كريمي فاخر ولون بني محمر. مواقيت الصلاة حسب تقويم وزارة الأوقاف الأردنية",
+ "look": {
+  "level": 1,
+  "style": "Mihrab arch",
+  "idea": "Today's Hijri and Gregorian date, next prayer, Ramadan countdown",
+  "hero": "Hijri day numeral on a mihrab arch beside the Gregorian day",
+  "archetype": "number",
+  "palette": "warm cream ground, deep maroon accent, pale sand arch; espresso ground with rose-copper accent in dark mode",
+  "type": "default, numerals bold, Arabic-Indic digits"
+ },
+ "hosts": [],
+ "location": true,
+ "settings": [],
+ "connector": null,
+ "updates": [
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": "second"
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 90
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 360
+  }
+ ]
+}

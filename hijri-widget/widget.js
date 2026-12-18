@@ -41,7 +41,7 @@ const nextHijri = (m, d, today) => {
 };
 const OCCASIONS = [["الإسراء والمعراج", 7, 27], ["رمضان", 9, 1], ["عيد الفطر", 10, 1], ["عيد الأضحى", 12, 10], ["رأس السنة الهجرية", 1, 1]];
 
-// Prayer times: Fajr and Isha at 18°, Asr by the shadow of 1 (as in Jordan).
+// Prayer times by the method of the Jordanian Ministry of Awqaf: Fajr and Isha at 18°, Maghrib 5 min after sunset, Asr by the shadow of 1.
 const RAD = Math.PI / 180, fix = h => ((h % 24) + 24) % 24;
 const sunAt = jd => { const D = jd - 2451545, g = (357.529 + 0.98560028 * D) * RAD, q = 280.459 + 0.98564736 * D, L = (q + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * RAD, e = (23.439 - 0.00000036 * D) * RAD;
   const ra = Math.atan2(Math.cos(e) * Math.sin(L), Math.cos(L)) / RAD / 15; return { decl: Math.asin(Math.sin(e) * Math.sin(L)), eqt: q / 15 - fix(ra) }; };
@@ -55,7 +55,7 @@ const prayersOf = (day, lat, lon) => {
   if (isNaN(fajr)) fajr = rise - 1.5; if (isNaN(isha)) isha = set + 1.5;
   const at = h => Math.ceil((day * DAY + (h - lon / 15) * 3600000) / 60000) * 60000;
   const friday = partsOf(day).weekday === 5;
-  return [["الفجر", fajr], ["الشروق", rise], [friday ? "الجمعة" : "الظهر", noonAt(0.5) + 1 / 60], ["العصر", angle(asrAngle, 13 / 24, false)], ["المغرب", set], ["العشاء", isha]]
+  return [["الفجر", fajr], ["الشروق", rise], [friday ? "الجمعة" : "الظهر", noonAt(0.5)], ["العصر", angle(asrAngle, 13 / 24, false)], ["المغرب", set + 5 / 60], ["العشاء", isha]]
     .map(([name, h], i) => ({ name, at: at(h), prayer: i !== 1 }));
 };
 
