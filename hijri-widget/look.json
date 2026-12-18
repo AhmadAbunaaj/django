@@ -1,0 +1,15 @@
+{
+  "level": 1,
+  "use": "personal",
+  "core": "weekday, Gregorian day/month/year, Hijri day/month/year, countdown to next prayer with its name, progress bar and days left to Ramadan, Arabic-Indic digits",
+  "asked": "like the shared picture: cream/beige luxurious card, reddish-brown (maroon) accent, Arabic calligraphy watermark, Islamic geometric ornament, Arabic-Indic digits",
+  "theme": false,
+  "build": "holidays",
+  "things": ["mosque arch (mihrab)", "eight-point star (khatam)", "crescent moon", "prayer bead string (misbaha)", "sundial shadow", "hijri wall calendar leaf"],
+  "ideas": [
+    {"name": "Twin calendar leaf", "body": "cream card split by a thin vertical rule: Gregorian day numeral on one side, Hijri day numeral on the other, faint eight-point star ornament in a corner", "holds": "two big day numerals hold the two dates; header line holds weekday and next-prayer countdown; maroon bar holds the way to Ramadan", "detail": "no picture, no texture beyond one faint geometric star", "own": false, "ground": "#F3EBDD #E8DCC6 #8A3B2A #3B2A20; dark #221A15", "type": "default", "rows": "prayer rows: name left, time right, next one in maroon with a dot", "fit": 5, "calm": false},
+    {"name": "Mihrab arch", "body": "a tall pointed arch shape in maroon framing the next prayer countdown, dates around it", "holds": "arch holds next prayer and live timer; dates under it", "detail": "no dome, no minaret, only the arch outline", "own": false, "ground": "#F5EFE4 #7A2E22 #C9A86A #2A1E18; dark #1E1612", "type": "default", "rows": "five prayer chips under arch", "fit": 4, "calm": false},
+    {"name": "Day ring of prayers", "body": "a ring split into five arcs, one per prayer, the passed part of the day filled in maroon, countdown in the middle", "holds": "ring arcs hold prayer times, center holds next prayer", "detail": "dates as a small header only", "own": false, "ground": "#F2ECE2 #9B4A35 #D8C7A8 #2E2420; dark #1C1714", "type": "rounded", "rows": "none", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, dark ink, gray secondary text, one maroon accent for the countdown and Ramadan bar", "holds": "weekday and both dates as text lines, countdown in maroon", "detail": "no ornament", "own": false, "ground": "#FFFFFF #F2F2F2 #8A3B2A #1C1C1E; dark #1C1C1E", "type": "default", "rows": "prayer list name/time", "fit": 4, "calm": true}
+  ]
+}
